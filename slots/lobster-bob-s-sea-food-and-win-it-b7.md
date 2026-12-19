@@ -69,8 +69,8 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": true
     },
     {
-      "rtp": "96.02",
-      "variant": "bonus_buy",
+      "rtp": "96.04",
+      "variant": "ante_bet",
       "is_default": false
     },
     {

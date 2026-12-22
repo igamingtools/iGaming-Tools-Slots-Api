@@ -69,7 +69,7 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": true
     }
   ],
-  "volatility": "high",
+  "volatility": "low",
   "mechanic": "lines",
   "reels": 5,
   "rows": 4,

@@ -34,10 +34,10 @@
 | Ice Fish | InOut Games | [doc](ice-fish-b22.md) | [live](https://i-gaming.tools/slot-games/ice-fish-b22/) |
 | Joker Poker | InOut Games | [doc](joker-poker-b22.md) | [live](https://i-gaming.tools/slot-games/joker-poker-b22/) |
 | Sweet Keno | InOut Games | [doc](sweet-keno-b22.md) | [live](https://i-gaming.tools/slot-games/sweet-keno-b22/) |
-| Wild Wild Riches | Pragmatic Play | [doc](wild-wild-riches-b7.md) | [live](https://i-gaming.tools/slot-games/wild-wild-riches-b7/) |
 | Fish Road | InOut Games | [doc](fish-road-b22.md) | [live](https://i-gaming.tools/slot-games/fish-road-b22/) |
 | Chicken Coin | InOut Games | [doc](chicken-coin-b22.md) | [live](https://i-gaming.tools/slot-games/chicken-coin-b22/) |
 | Twist San Quentin | InOut Games | [doc](twist-san-quentin-b22.md) | [live](https://i-gaming.tools/slot-games/twist-san-quentin-b22/) |
+| Wild Wild Riches | Pragmatic Play | [doc](wild-wild-riches-b7.md) | [live](https://i-gaming.tools/slot-games/wild-wild-riches-b7/) |
 | Bikini Island | Habanero | [doc](bikini-island-b29.md) | [live](https://i-gaming.tools/slot-games/bikini-island-b29/) |
 | Forest Arrow | InOut Games | [doc](forest-arrow-b22.md) | [live](https://i-gaming.tools/slot-games/forest-arrow-b22/) |
 | Topo Mole | InOut Games | [doc](topo-mole-b22.md) | [live](https://i-gaming.tools/slot-games/topo-mole-b22/) |
@@ -425,6 +425,9 @@
 | Eye of Horus Megaways | Blueprint Gaming | [doc](eye-of-horus-megaways-b31.md) | [live](https://i-gaming.tools/slot-games/eye-of-horus-megaways-b31/) |
 | Wolf Fury Fire Blitz | Blueprint Gaming | [doc](wolf-fury-fire-blitz-b31.md) | [live](https://i-gaming.tools/slot-games/wolf-fury-fire-blitz-b31/) |
 | Spin Strike | Turbo Games | [doc](spin-strike-b27.md) | [live](https://i-gaming.tools/slot-games/spin-strike-b27/) |
+| Wild Wild Riches Megaways | Pragmatic Play | [doc](wild-wild-riches-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/wild-wild-riches-megaways-b7/) |
+| Big Bass Xmas Extreme | Pragmatic Play | [doc](big-bass-xmas-extreme-b7.md) | [live](https://i-gaming.tools/slot-games/big-bass-xmas-extreme-b7/) |
+| Infinity Pull | BGaming | [doc](infinity-pull-b10.md) | [live](https://i-gaming.tools/slot-games/infinity-pull-b10/) |
 | Sultan's Diamond | PoggiPlay | [doc](sultan-s-diamond-b23.md) | [live](https://i-gaming.tools/slot-games/sultan-s-diamond-b23/) |
 | Forging Wilds | Pragmatic Play | [doc](forging-wilds-b7.md) | [live](https://i-gaming.tools/slot-games/forging-wilds-b7/) |
 | Frightening Frankie | Pragmatic Play | [doc](frightening-frankie-b7.md) | [live](https://i-gaming.tools/slot-games/frightening-frankie-b7/) |
@@ -667,7 +670,6 @@
 | Triple Jokers | Pragmatic Play | [doc](triple-jokers-b7.md) | [live](https://i-gaming.tools/slot-games/triple-jokers-b7/) |
 | Mystery of the Orient | Pragmatic Play | [doc](mystery-of-the-orient-b7.md) | [live](https://i-gaming.tools/slot-games/mystery-of-the-orient-b7/) |
 | Wealthy Frog | Pragmatic Play | [doc](wealthy-frog-b7.md) | [live](https://i-gaming.tools/slot-games/wealthy-frog-b7/) |
-| Big Bass Xmas Extreme | Pragmatic Play | [doc](big-bass-xmas-extreme-b7.md) | [live](https://i-gaming.tools/slot-games/big-bass-xmas-extreme-b7/) |
 | Yeti Quest | Pragmatic Play | [doc](yeti-quest-b7.md) | [live](https://i-gaming.tools/slot-games/yeti-quest-b7/) |
 | Sweet Bonanza Xmas | Pragmatic Play | [doc](sweet-bonanza-xmas-b7.md) | [live](https://i-gaming.tools/slot-games/sweet-bonanza-xmas-b7/) |
 | Spin & Score Megaways™ | Pragmatic Play | [doc](spin-score-megawaystm-b7.md) | [live](https://i-gaming.tools/slot-games/spin-score-megawaystm-b7/) |
@@ -694,13 +696,13 @@
 | Mustang Gold | Pragmatic Play | [doc](mustang-gold-b7.md) | [live](https://i-gaming.tools/slot-games/mustang-gold-b7/) |
 | Aztec Powernudge | Pragmatic Play | [doc](aztec-powernudge-b7.md) | [live](https://i-gaming.tools/slot-games/aztec-powernudge-b7/) |
 | Star Bounty | Pragmatic Play | [doc](star-bounty-b7.md) | [live](https://i-gaming.tools/slot-games/star-bounty-b7/) |
-| Down the Rails | Pragmatic Play | [doc](down-the-rails-b7.md) | [live](https://i-gaming.tools/slot-games/down-the-rails-b7/) |
 | Floating Dragon Wild Horses | Pragmatic Play | [doc](floating-dragon-wild-horses-b7.md) | [live](https://i-gaming.tools/slot-games/floating-dragon-wild-horses-b7/) |
 | Wolf Gold 4 Pack | Pragmatic Play | [doc](wolf-gold-4-pack-b7.md) | [live](https://i-gaming.tools/slot-games/wolf-gold-4-pack-b7/) |
 | Big Bass Halloween 2 | Pragmatic Play | [doc](big-bass-halloween-2-b7.md) | [live](https://i-gaming.tools/slot-games/big-bass-halloween-2-b7/) |
 | Bikini Paradise | Pocket Games Soft | [doc](bikini-paradise-b30.md) | [live](https://i-gaming.tools/slot-games/bikini-paradise-b30/) |
 | Starz Megaways | Pragmatic Play | [doc](starz-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/starz-megaways-b7/) |
 | Mummy's Jewels 100 | Pragmatic Play | [doc](mummy-s-jewels-100-b7.md) | [live](https://i-gaming.tools/slot-games/mummy-s-jewels-100-b7/) |
+| Down the Rails | Pragmatic Play | [doc](down-the-rails-b7.md) | [live](https://i-gaming.tools/slot-games/down-the-rails-b7/) |
 | Spirit of Adventure | Pragmatic Play | [doc](spirit-of-adventure-b7.md) | [live](https://i-gaming.tools/slot-games/spirit-of-adventure-b7/) |
 | Barn Festival | Pragmatic Play | [doc](barn-festival-b7.md) | [live](https://i-gaming.tools/slot-games/barn-festival-b7/) |
 | Gates of Hades | Pragmatic Play | [doc](gates-of-hades-b7.md) | [live](https://i-gaming.tools/slot-games/gates-of-hades-b7/) |
@@ -728,9 +730,9 @@
 | Dynamite Diggin Doug | Pragmatic Play | [doc](dynamite-diggin-doug-b7.md) | [live](https://i-gaming.tools/slot-games/dynamite-diggin-doug-b7/) |
 | Wild West Duels | Pragmatic Play | [doc](wild-west-duels-b7.md) | [live](https://i-gaming.tools/slot-games/wild-west-duels-b7/) |
 | Red Hot Luck | Pragmatic Play | [doc](red-hot-luck-b7.md) | [live](https://i-gaming.tools/slot-games/red-hot-luck-b7/) |
-| Book of Kingdoms | Pragmatic Play | [doc](book-of-kingdoms-b7.md) | [live](https://i-gaming.tools/slot-games/book-of-kingdoms-b7/) |
 | Duel of Night & Day | Pragmatic Play | [doc](duel-of-night-day-b7.md) | [live](https://i-gaming.tools/slot-games/duel-of-night-day-b7/) |
 | Sticky Bees | Pragmatic Play | [doc](sticky-bees-b7.md) | [live](https://i-gaming.tools/slot-games/sticky-bees-b7/) |
+| Book of Kingdoms | Pragmatic Play | [doc](book-of-kingdoms-b7.md) | [live](https://i-gaming.tools/slot-games/book-of-kingdoms-b7/) |
 | Beware The Deep Megaways | Pragmatic Play | [doc](beware-the-deep-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/beware-the-deep-megaways-b7/) |
 | Out of the Woods | Pragmatic Play | [doc](out-of-the-woods-b7.md) | [live](https://i-gaming.tools/slot-games/out-of-the-woods-b7/) |
 | Book of the Fallen | Pragmatic Play | [doc](book-of-the-fallen-b7.md) | [live](https://i-gaming.tools/slot-games/book-of-the-fallen-b7/) |
@@ -740,29 +742,29 @@
 | Oishi Delights | Pocket Games Soft | [doc](oishi-delights-b30.md) | [live](https://i-gaming.tools/slot-games/oishi-delights-b30/) |
 | Vampy Party | Pragmatic Play | [doc](vampy-party-b7.md) | [live](https://i-gaming.tools/slot-games/vampy-party-b7/) |
 | Might of Freya Megaways | Pragmatic Play | [doc](might-of-freya-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/might-of-freya-megaways-b7/) |
-| Aztec Smash | Pragmatic Play | [doc](aztec-smash-b7.md) | [live](https://i-gaming.tools/slot-games/aztec-smash-b7/) |
-| The Red Queen | Pragmatic Play | [doc](the-red-queen-b7.md) | [live](https://i-gaming.tools/slot-games/the-red-queen-b7/) |
-| Sumo Supreme Megaways | Pragmatic Play | [doc](sumo-supreme-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/sumo-supreme-megaways-b7/) |
-| Happy Nets | Pragmatic Play | [doc](happy-nets-b7.md) | [live](https://i-gaming.tools/slot-games/happy-nets-b7/) |
 | Rainbow Reels | Pragmatic Play | [doc](rainbow-reels-b7.md) | [live](https://i-gaming.tools/slot-games/rainbow-reels-b7/) |
 | Bounty Hunter | Pragmatic Play | [doc](bounty-hunter-b7.md) | [live](https://i-gaming.tools/slot-games/bounty-hunter-b7/) |
 | Cash Bonanza | Pragmatic Play | [doc](cash-bonanza-b7.md) | [live](https://i-gaming.tools/slot-games/cash-bonanza-b7/) |
+| The Red Queen | Pragmatic Play | [doc](the-red-queen-b7.md) | [live](https://i-gaming.tools/slot-games/the-red-queen-b7/) |
+| Sumo Supreme Megaways | Pragmatic Play | [doc](sumo-supreme-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/sumo-supreme-megaways-b7/) |
+| Happy Nets | Pragmatic Play | [doc](happy-nets-b7.md) | [live](https://i-gaming.tools/slot-games/happy-nets-b7/) |
+| Aztec Smash | Pragmatic Play | [doc](aztec-smash-b7.md) | [live](https://i-gaming.tools/slot-games/aztec-smash-b7/) |
 | Super Tiki Strike | Pragmatic Play | [doc](super-tiki-strike-b7.md) | [live](https://i-gaming.tools/slot-games/super-tiki-strike-b7/) |
 | Tiny Toads | Pragmatic Play | [doc](tiny-toads-b7.md) | [live](https://i-gaming.tools/slot-games/tiny-toads-b7/) |
 | Money Stacks Megaways™ | Pragmatic Play | [doc](money-stacks-megawaystm-b7.md) | [live](https://i-gaming.tools/slot-games/money-stacks-megawaystm-b7/) |
 | Plushie Wins | Pragmatic Play | [doc](plushie-wins-b7.md) | [live](https://i-gaming.tools/slot-games/plushie-wins-b7/) |
 | The Dog House – Royal Hunt | Pragmatic Play | [doc](the-dog-house-royal-hunt-b7.md) | [live](https://i-gaming.tools/slot-games/the-dog-house-royal-hunt-b7/) |
 | John Hunter and the Book of Tut Respin | Pragmatic Play | [doc](john-hunter-and-the-book-of-tut-respin-b7.md) | [live](https://i-gaming.tools/slot-games/john-hunter-and-the-book-of-tut-respin-b7/) |
-| Bigger Bass Splash | Pragmatic Play | [doc](bigger-bass-splash-b7.md) | [live](https://i-gaming.tools/slot-games/bigger-bass-splash-b7/) |
 | Bear Crazy | Pragmatic Play | [doc](bear-crazy-b7.md) | [live](https://i-gaming.tools/slot-games/bear-crazy-b7/) |
 | Big Bass Bonanza 3 Reeler | Pragmatic Play | [doc](big-bass-bonanza-3-reeler-b7.md) | [live](https://i-gaming.tools/slot-games/big-bass-bonanza-3-reeler-b7/) |
 | Caishen's Cash Pots | Pragmatic Play | [doc](caishen-s-cash-pots-b7.md) | [live](https://i-gaming.tools/slot-games/caishen-s-cash-pots-b7/) |
-| John Hunter and the Aztec Treasure | Pragmatic Play | [doc](john-hunter-and-the-aztec-treasure-b7.md) | [live](https://i-gaming.tools/slot-games/john-hunter-and-the-aztec-treasure-b7/) |
 | Floating Dragon Megaways | Pragmatic Play | [doc](floating-dragon-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/floating-dragon-megaways-b7/) |
-| Rocket Blast Megaways | Pragmatic Play | [doc](rocket-blast-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/rocket-blast-megaways-b7/) |
 | Aztec Gems Megaways | Pragmatic Play | [doc](aztec-gems-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/aztec-gems-megaways-b7/) |
 | Raging Waterfall Megaways | Pragmatic Play | [doc](raging-waterfall-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/raging-waterfall-megaways-b7/) |
 | Big Bass Boxing Bonus Round | Pragmatic Play | [doc](big-bass-boxing-bonus-round-b7.md) | [live](https://i-gaming.tools/slot-games/big-bass-boxing-bonus-round-b7/) |
+| Bigger Bass Splash | Pragmatic Play | [doc](bigger-bass-splash-b7.md) | [live](https://i-gaming.tools/slot-games/bigger-bass-splash-b7/) |
+| Rocket Blast Megaways | Pragmatic Play | [doc](rocket-blast-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/rocket-blast-megaways-b7/) |
+| John Hunter and the Aztec Treasure | Pragmatic Play | [doc](john-hunter-and-the-aztec-treasure-b7.md) | [live](https://i-gaming.tools/slot-games/john-hunter-and-the-aztec-treasure-b7/) |
 | Penguins Christmas Party Time | Pragmatic Play | [doc](penguins-christmas-party-time-b7.md) | [live](https://i-gaming.tools/slot-games/penguins-christmas-party-time-b7/) |
 | Fonzo's Feline Fortunes | Pragmatic Play | [doc](fonzo-s-feline-fortunes-b7.md) | [live](https://i-gaming.tools/slot-games/fonzo-s-feline-fortunes-b7/) |
 | Chilli Heat Spicy Spins | Pragmatic Play | [doc](chilli-heat-spicy-spins-b7.md) | [live](https://i-gaming.tools/slot-games/chilli-heat-spicy-spins-b7/) |
@@ -829,8 +831,8 @@
 | Sweet Burst | Pragmatic Play | [doc](sweet-burst-b7.md) | [live](https://i-gaming.tools/slot-games/sweet-burst-b7/) |
 | Bounty Gold | Pragmatic Play | [doc](bounty-gold-b7.md) | [live](https://i-gaming.tools/slot-games/bounty-gold-b7/) |
 | Escape the Pyramid – Fire & Ice | Pragmatic Play | [doc](escape-the-pyramid-fire-ice-b7.md) | [live](https://i-gaming.tools/slot-games/escape-the-pyramid-fire-ice-b7/) |
-| Dragon's Crash | BGaming | [doc](dragon-s-crash-b10.md) | [live](https://i-gaming.tools/slot-games/dragon-s-crash-b10/) |
 | Santa's Slay | Pragmatic Play | [doc](santa-s-slay-b7.md) | [live](https://i-gaming.tools/slot-games/santa-s-slay-b7/) |
+| Dragon's Crash | BGaming | [doc](dragon-s-crash-b10.md) | [live](https://i-gaming.tools/slot-games/dragon-s-crash-b10/) |
 | Chicken Drop | Pragmatic Play | [doc](chicken-drop-b7.md) | [live](https://i-gaming.tools/slot-games/chicken-drop-b7/) |
 | Juicy Fruits | Pragmatic Play | [doc](juicy-fruits-b7.md) | [live](https://i-gaming.tools/slot-games/juicy-fruits-b7/) |
 | Gem Elevator | Pragmatic Play | [doc](gem-elevator-b7.md) | [live](https://i-gaming.tools/slot-games/gem-elevator-b7/) |
@@ -1010,10 +1012,10 @@
 | Book of Crown | PoggiPlay | [doc](book-of-crown-b23.md) | [live](https://i-gaming.tools/slot-games/book-of-crown-b23/) |
 | Reel Banks | Pragmatic Play | [doc](reel-banks-b7.md) | [live](https://i-gaming.tools/slot-games/reel-banks-b7/) |
 | Aviamasters | BGaming | [doc](aviamasters-b10.md) | [live](https://i-gaming.tools/slot-games/aviamasters-b10/) |
+| Aviamasters 2 | BGaming | [doc](aviamasters-2-b10.md) | [live](https://i-gaming.tools/slot-games/aviamasters-2-b10/) |
 | Domnitor's Treasure | BGaming | [doc](domnitor-s-treasure-b10.md) | [live](https://i-gaming.tools/slot-games/domnitor-s-treasure-b10/) |
 | Backyard Grill | BGaming | [doc](backyard-grill-b10.md) | [live](https://i-gaming.tools/slot-games/backyard-grill-b10/) |
 | Gemza | BGaming | [doc](gemza-b10.md) | [live](https://i-gaming.tools/slot-games/gemza-b10/) |
-| Aviamasters 2 | BGaming | [doc](aviamasters-2-b10.md) | [live](https://i-gaming.tools/slot-games/aviamasters-2-b10/) |
 | Totally Hot | BGaming | [doc](totally-hot-b10.md) | [live](https://i-gaming.tools/slot-games/totally-hot-b10/) |
 | Panda Luck | BGaming | [doc](panda-luck-b10.md) | [live](https://i-gaming.tools/slot-games/panda-luck-b10/) |
 | Rocket Eruption: Triple Blast | BGaming | [doc](rocket-eruption-triple-blast-b10.md) | [live](https://i-gaming.tools/slot-games/rocket-eruption-triple-blast-b10/) |
@@ -1064,12 +1066,11 @@
 | Always Up\! | BGaming | [doc](always-up-b10.md) | [live](https://i-gaming.tools/slot-games/always-up-b10/) |
 | Money Maker | BGaming | [doc](money-maker-b10.md) | [live](https://i-gaming.tools/slot-games/money-maker-b10/) |
 | Book of Kemet | BGaming | [doc](book-of-kemet-b10.md) | [live](https://i-gaming.tools/slot-games/book-of-kemet-b10/) |
-| Lucky 8 Merge Up™ | BGaming | [doc](lucky-8-merge-uptm-b10.md) | [live](https://i-gaming.tools/slot-games/lucky-8-merge-uptm-b10/) |
 | Chicken Shot | BGaming | [doc](chicken-shot-b10.md) | [live](https://i-gaming.tools/slot-games/chicken-shot-b10/) |
-| Beast Band | BGaming | [doc](beast-band-b10.md) | [live](https://i-gaming.tools/slot-games/beast-band-b10/) |
+| Lucky 8 Merge Up™ | BGaming | [doc](lucky-8-merge-uptm-b10.md) | [live](https://i-gaming.tools/slot-games/lucky-8-merge-uptm-b10/) |
 | Ice Scratch Gold | BGaming | [doc](ice-scratch-gold-b10.md) | [live](https://i-gaming.tools/slot-games/ice-scratch-gold-b10/) |
+| Beast Band | BGaming | [doc](beast-band-b10.md) | [live](https://i-gaming.tools/slot-games/beast-band-b10/) |
 | Gemhalla Xtreme | BGaming | [doc](gemhalla-xtreme-b10.md) | [live](https://i-gaming.tools/slot-games/gemhalla-xtreme-b10/) |
-| Infinity Pull | BGaming | [doc](infinity-pull-b10.md) | [live](https://i-gaming.tools/slot-games/infinity-pull-b10/) |
 | Face Off | BGaming | [doc](face-off-b10.md) | [live](https://i-gaming.tools/slot-games/face-off-b10/) |
 | Jaguar Drop | Push Gaming | [doc](jaguar-drop-b28.md) | [live](https://i-gaming.tools/slot-games/jaguar-drop-b28/) |
 | The Dog House Megaways 1000 | Pragmatic Play | [doc](the-dog-house-megaways-1000-b7.md) | [live](https://i-gaming.tools/slot-games/the-dog-house-megaways-1000-b7/) |
@@ -1109,10 +1110,10 @@
 | Doomsday Saloon | BGaming | [doc](doomsday-saloon-b10.md) | [live](https://i-gaming.tools/slot-games/doomsday-saloon-b10/) |
 | Halloween Bonanza | BGaming | [doc](halloween-bonanza-b10.md) | [live](https://i-gaming.tools/slot-games/halloween-bonanza-b10/) |
 | King of Cash | BGaming | [doc](king-of-cash-b10.md) | [live](https://i-gaming.tools/slot-games/king-of-cash-b10/) |
-| Scratch Alpaca Gold | BGaming | [doc](scratch-alpaca-gold-b10.md) | [live](https://i-gaming.tools/slot-games/scratch-alpaca-gold-b10/) |
 | Piggy Bank Hold&Win | BGaming | [doc](piggy-bank-hold-win-b10.md) | [live](https://i-gaming.tools/slot-games/piggy-bank-hold-win-b10/) |
 | Golden Pinata Hold and Win | BGaming | [doc](golden-pinata-hold-and-win-b10.md) | [live](https://i-gaming.tools/slot-games/golden-pinata-hold-and-win-b10/) |
 | Alchemist Bonanza | BGaming | [doc](alchemist-bonanza-b10.md) | [live](https://i-gaming.tools/slot-games/alchemist-bonanza-b10/) |
+| Scratch Alpaca Gold | BGaming | [doc](scratch-alpaca-gold-b10.md) | [live](https://i-gaming.tools/slot-games/scratch-alpaca-gold-b10/) |
 | Keepers Of The Secret | BGaming | [doc](keepers-of-the-secret-b10.md) | [live](https://i-gaming.tools/slot-games/keepers-of-the-secret-b10/) |
 | Lucky Dragon MultiDice X | BGaming | [doc](lucky-dragon-multidice-x-b10.md) | [live](https://i-gaming.tools/slot-games/lucky-dragon-multidice-x-b10/) |
 | Fruit Million St\.Valentines | BGaming | [doc](fruit-million-st-valentines-b10.md) | [live](https://i-gaming.tools/slot-games/fruit-million-st-valentines-b10/) |
@@ -1122,11 +1123,11 @@
 | Mask Carnival | Pocket Games Soft | [doc](mask-carnival-b30.md) | [live](https://i-gaming.tools/slot-games/mask-carnival-b30/) |
 | Aztec's Claw Wild Dice | BGaming | [doc](aztec-s-claw-wild-dice-b10.md) | [live](https://i-gaming.tools/slot-games/aztec-s-claw-wild-dice-b10/) |
 | Street Power | BGaming | [doc](street-power-b10.md) | [live](https://i-gaming.tools/slot-games/street-power-b10/) |
+| Luck & Magic Scratch | BGaming | [doc](luck-magic-scratch-b10.md) | [live](https://i-gaming.tools/slot-games/luck-magic-scratch-b10/) |
 | Wild Card Gang | BGaming | [doc](wild-card-gang-b10.md) | [live](https://i-gaming.tools/slot-games/wild-card-gang-b10/) |
 | Panda's Wealth | BGaming | [doc](panda-s-wealth-b10.md) | [live](https://i-gaming.tools/slot-games/panda-s-wealth-b10/) |
 | Potion Spells | BGaming | [doc](potion-spells-b10.md) | [live](https://i-gaming.tools/slot-games/potion-spells-b10/) |
 | Aztec Magic Bonanza | BGaming | [doc](aztec-magic-bonanza-b10.md) | [live](https://i-gaming.tools/slot-games/aztec-magic-bonanza-b10/) |
-| Luck & Magic Scratch | BGaming | [doc](luck-magic-scratch-b10.md) | [live](https://i-gaming.tools/slot-games/luck-magic-scratch-b10/) |
 | Scratch Alpaca Bronze | BGaming | [doc](scratch-alpaca-bronze-b10.md) | [live](https://i-gaming.tools/slot-games/scratch-alpaca-bronze-b10/) |
 | Sakura Riches 60 | BGaming | [doc](sakura-riches-60-b10.md) | [live](https://i-gaming.tools/slot-games/sakura-riches-60-b10/) |
 | Mythical Guardians | Pocket Games Soft | [doc](mythical-guardians-b30.md) | [live](https://i-gaming.tools/slot-games/mythical-guardians-b30/) |
@@ -1163,7 +1164,6 @@
 | Lucky Lady's Clover | BGaming | [doc](lucky-lady-s-clover-b10.md) | [live](https://i-gaming.tools/slot-games/lucky-lady-s-clover-b10/) |
 | Capymania Yellow | BGaming | [doc](capymania-yellow-b10.md) | [live](https://i-gaming.tools/slot-games/capymania-yellow-b10/) |
 | Chicken Rush | BGaming | [doc](chicken-rush-b10.md) | [live](https://i-gaming.tools/slot-games/chicken-rush-b10/) |
-| Wild Wild Riches Megaways | Pragmatic Play | [doc](wild-wild-riches-megaways-b7.md) | [live](https://i-gaming.tools/slot-games/wild-wild-riches-megaways-b7/) |
 | Sugar Rush 1000 | Pragmatic Play | [doc](sugar-rush-1000-b7.md) | [live](https://i-gaming.tools/slot-games/sugar-rush-1000-b7/) |
 | Jewel Rush | Pragmatic Play | [doc](jewel-rush-b7.md) | [live](https://i-gaming.tools/slot-games/jewel-rush-b7/) |
 | Eye of Spartacus | Pragmatic Play | [doc](eye-of-spartacus-b7.md) | [live](https://i-gaming.tools/slot-games/eye-of-spartacus-b7/) |

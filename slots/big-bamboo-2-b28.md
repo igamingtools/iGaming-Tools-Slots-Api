@@ -74,12 +74,12 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": false
     },
     {
-      "rtp": "96.07",
-      "variant": "feature",
+      "rtp": "96.42",
+      "variant": "bonus_buy",
       "is_default": false
     }
   ],
-  "volatility": "",
+  "volatility": "high",
   "mechanic": "lines",
   "reels": 5,
   "rows": 6,

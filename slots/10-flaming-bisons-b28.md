@@ -74,15 +74,15 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": false
     },
     {
-      "rtp": "96.46",
-      "variant": "player_config",
+      "rtp": "94.47",
+      "variant": "operator_config",
       "is_default": false
     }
   ],
-  "volatility": "",
+  "volatility": "medium",
   "mechanic": "lines",
   "reels": 5,
-  "rows": 3,
+  "rows": null,
   "jackpot_type": "fixed",
   "has_bonus_buy": "yes",
   "bonus_buys": [

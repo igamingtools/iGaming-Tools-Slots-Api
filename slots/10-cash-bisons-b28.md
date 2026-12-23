@@ -74,12 +74,12 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": false
     },
     {
-      "rtp": "96.29",
-      "variant": "player_config",
+      "rtp": "94.37",
+      "variant": "operator_config",
       "is_default": false
     }
   ],
-  "volatility": "",
+  "volatility": "med_low",
   "mechanic": "lines",
   "reels": 5,
   "rows": null,
@@ -109,12 +109,12 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Adjustable Grid"
     },
     {
-      "slug": "free_spins",
-      "name": "Free Spins"
+      "slug": "adjustable-paylines",
+      "name": "Adjustable Paylines"
     },
     {
-      "slug": "growing-reels",
-      "name": "Growing Reels"
+      "slug": "free_spins",
+      "name": "Free Spins"
     }
   ],
   "assets": {

@@ -8,7 +8,7 @@ Browse the live catalog at https://i-gaming.tools/slot-games/
 
 ## Currently 1378 slots documented
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ---
 

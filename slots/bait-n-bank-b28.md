@@ -67,6 +67,11 @@ $data = json_decode(curl_exec($ch), true);
       "rtp": "96.37",
       "variant": "default",
       "is_default": true
+    },
+    {
+      "rtp": "94.38",
+      "variant": "operator_config",
+      "is_default": false
     }
   ],
   "volatility": "low",
@@ -113,6 +118,10 @@ $data = json_decode(curl_exec($ch), true);
     "demo": {
       "page_url": "https://i-gaming.tools/slot-games/bait-n-bank-b28/"
     }
+  },
+  "studio": {
+    "slug": "reel-hot-games",
+    "name": "Reel Hot Games"
   }
 }
 ```

@@ -67,6 +67,11 @@ $data = json_decode(curl_exec($ch), true);
       "rtp": "96.34",
       "variant": "default",
       "is_default": true
+    },
+    {
+      "rtp": "94.27",
+      "variant": "operator_config",
+      "is_default": false
     }
   ],
   "volatility": "low",
@@ -105,10 +110,6 @@ $data = json_decode(curl_exec($ch), true);
     "demo": {
       "page_url": "https://i-gaming.tools/slot-games/diamond-supernova-5-b28/"
     }
-  },
-  "series": {
-    "slug": "diamond-supernova",
-    "name": "Diamond Supernova"
   }
 }
 ```

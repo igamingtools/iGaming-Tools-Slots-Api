@@ -69,17 +69,17 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": true
     },
     {
-      "rtp": "96.38",
-      "variant": "bonus_buy",
+      "rtp": "96.24",
+      "variant": "ante_bet",
       "is_default": false
     },
     {
-      "rtp": "94.01",
-      "variant": "operator_config",
+      "rtp": "96.38",
+      "variant": "bonus_buy",
       "is_default": false
     }
   ],
-  "volatility": "low",
+  "volatility": "med_low",
   "mechanic": "lines",
   "reels": 5,
   "rows": 3,

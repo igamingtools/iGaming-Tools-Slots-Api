@@ -69,13 +69,13 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": true
     },
     {
-      "rtp": "96.39",
-      "variant": "feature",
+      "rtp": "94.03",
+      "variant": "operator_config",
       "is_default": false
     },
     {
-      "rtp": "96.27",
-      "variant": "feature",
+      "rtp": "96.39",
+      "variant": "player_config",
       "is_default": false
     }
   ],

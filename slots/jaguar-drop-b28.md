@@ -80,7 +80,7 @@ $data = json_decode(curl_exec($ch), true);
     }
   ],
   "volatility": "medium",
-  "mechanic": "cluster",
+  "mechanic": "scatter_pays",
   "reels": 5,
   "rows": 5,
   "jackpot_type": "none",
@@ -107,12 +107,12 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Ante Bet"
     },
     {
-      "slug": "cluster_pays",
-      "name": "Cluster Pays"
-    },
-    {
       "slug": "free_spins",
       "name": "Free Spins"
+    },
+    {
+      "slug": "money-collect",
+      "name": "Money Collect"
     }
   ],
   "assets": {

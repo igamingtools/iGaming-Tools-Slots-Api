@@ -74,8 +74,8 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": false
     },
     {
-      "rtp": "94.43",
-      "variant": "operator_config",
+      "rtp": "95.39",
+      "variant": "bonus_buy",
       "is_default": false
     }
   ],

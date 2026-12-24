@@ -69,13 +69,13 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": true
     },
     {
-      "rtp": "96.42",
-      "variant": "ante_bet",
+      "rtp": "94.31",
+      "variant": "operator_config",
       "is_default": false
     },
     {
-      "rtp": "96.21",
-      "variant": "ante_bet",
+      "rtp": "96.42",
+      "variant": "player_config",
       "is_default": false
     }
   ],

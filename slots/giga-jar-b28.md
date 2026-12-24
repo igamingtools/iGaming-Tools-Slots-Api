@@ -72,6 +72,11 @@ $data = json_decode(curl_exec($ch), true);
       "rtp": "96.47",
       "variant": "ante_bet",
       "is_default": false
+    },
+    {
+      "rtp": "94.45",
+      "variant": "operator_config",
+      "is_default": false
     }
   ],
   "volatility": "medium",

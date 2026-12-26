@@ -99,12 +99,12 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Classic"
     },
     {
-      "slug": "neon",
-      "name": "Neon"
+      "slug": "fruits",
+      "name": "Fruits"
     },
     {
-      "slug": "road-trip",
-      "name": "Road Trip"
+      "slug": "neon",
+      "name": "Neon"
     }
   ],
   "features": [

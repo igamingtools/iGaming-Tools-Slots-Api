@@ -67,6 +67,11 @@ $data = json_decode(curl_exec($ch), true);
       "rtp": "97.03",
       "variant": "default",
       "is_default": true
+    },
+    {
+      "rtp": "94.67",
+      "variant": "operator_config",
+      "is_default": false
     }
   ],
   "volatility": "med_high",
@@ -78,6 +83,10 @@ $data = json_decode(curl_exec($ch), true);
   "bonus_buys": [],
   "release_date": "2018-06-19",
   "themes": [
+    {
+      "slug": "animals",
+      "name": "Animals"
+    },
     {
       "slug": "bees",
       "name": "Bees"

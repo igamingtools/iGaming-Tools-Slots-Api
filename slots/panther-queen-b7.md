@@ -79,16 +79,16 @@ $data = json_decode(curl_exec($ch), true);
   "release_date": null,
   "themes": [
     {
+      "slug": "animals",
+      "name": "Animals"
+    },
+    {
       "slug": "aztec",
       "name": "Aztec"
     },
     {
       "slug": "cats",
       "name": "Cats"
-    },
-    {
-      "slug": "jungle",
-      "name": "Jungle"
     }
   ],
   "features": [

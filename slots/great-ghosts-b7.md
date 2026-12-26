@@ -94,6 +94,10 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Ghosts"
     },
     {
+      "slug": "horror",
+      "name": "Horror"
+    },
+    {
       "slug": "victorian",
       "name": "Victorian"
     }

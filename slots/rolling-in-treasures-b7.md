@@ -102,10 +102,6 @@ $data = json_decode(curl_exec($ch), true);
     {
       "slug": "mining",
       "name": "Mining"
-    },
-    {
-      "slug": "western",
-      "name": "Western"
     }
   ],
   "features": [

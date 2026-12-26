@@ -104,8 +104,8 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Fishing"
     },
     {
-      "slug": "horror",
-      "name": "Horror"
+      "slug": "halloween",
+      "name": "Halloween"
     },
     {
       "slug": "zombies",

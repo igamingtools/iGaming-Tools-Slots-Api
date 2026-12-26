@@ -79,10 +79,6 @@ $data = json_decode(curl_exec($ch), true);
   "release_date": "2016-12-20",
   "themes": [
     {
-      "slug": "chinese",
-      "name": "Chinese"
-    },
-    {
       "slug": "dragons",
       "name": "Dragons"
     }

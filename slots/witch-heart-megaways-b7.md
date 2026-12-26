@@ -95,10 +95,6 @@ $data = json_decode(curl_exec($ch), true);
   "release_date": "2025-05-05",
   "themes": [
     {
-      "slug": "horror",
-      "name": "Horror"
-    },
-    {
       "slug": "witchcraft",
       "name": "Witchcraft"
     }

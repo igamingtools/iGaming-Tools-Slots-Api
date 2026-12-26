@@ -96,7 +96,7 @@ $data = json_decode(curl_exec($ch), true);
   "themes": [
     {
       "slug": "sweets",
-      "name": "Sweets"
+      "name": "Candy"
     }
   ],
   "features": [

@@ -83,10 +83,6 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Fortune Telling"
     },
     {
-      "slug": "horror",
-      "name": "Horror"
-    },
-    {
       "slug": "witchcraft",
       "name": "Witchcraft"
     }

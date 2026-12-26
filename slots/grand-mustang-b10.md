@@ -100,12 +100,12 @@ $data = json_decode(curl_exec($ch), true);
   "release_date": "2025-08-18",
   "themes": [
     {
-      "slug": "horses",
-      "name": "Horses"
+      "slug": "animals",
+      "name": "Animals"
     },
     {
-      "slug": "western",
-      "name": "Western"
+      "slug": "horses",
+      "name": "Horses"
     }
   ],
   "features": [

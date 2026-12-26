@@ -93,8 +93,8 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Classic"
     },
     {
-      "slug": "luxury",
-      "name": "Luxury"
+      "slug": "fruits",
+      "name": "Fruits"
     }
   ],
   "features": [

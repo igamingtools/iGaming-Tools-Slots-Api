@@ -94,12 +94,12 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Asian"
     },
     {
-      "slug": "money",
-      "name": "Money"
+      "slug": "chinese",
+      "name": "Chinese"
     },
     {
-      "slug": "tigers",
-      "name": "Tigers"
+      "slug": "money",
+      "name": "Money"
     }
   ],
   "features": [

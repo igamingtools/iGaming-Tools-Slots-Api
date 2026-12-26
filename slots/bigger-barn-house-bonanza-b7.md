@@ -100,6 +100,10 @@ $data = json_decode(curl_exec($ch), true);
   "release_date": "2025-09-22",
   "themes": [
     {
+      "slug": "animals",
+      "name": "Animals"
+    },
+    {
       "slug": "farm",
       "name": "Farm"
     }

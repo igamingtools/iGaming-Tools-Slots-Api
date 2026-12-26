@@ -104,6 +104,10 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Animals"
     },
     {
+      "slug": "ocean",
+      "name": "Ocean"
+    },
+    {
       "slug": "tropical",
       "name": "Tropical"
     }

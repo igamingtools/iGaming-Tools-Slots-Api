@@ -80,7 +80,7 @@ $data = json_decode(curl_exec($ch), true);
     }
   ],
   "volatility": "high",
-  "mechanic": "ways",
+  "mechanic": "scatter_pays",
   "reels": 6,
   "rows": 5,
   "jackpot_type": "none",
@@ -94,10 +94,6 @@ $data = json_decode(curl_exec($ch), true);
   ],
   "release_date": "2023-01-26",
   "themes": [
-    {
-      "slug": "horror",
-      "name": "Horror"
-    },
     {
       "slug": "monsters",
       "name": "Monsters"

@@ -75,7 +75,7 @@ $data = json_decode(curl_exec($ch), true);
     }
   ],
   "volatility": "high",
-  "mechanic": "ways",
+  "mechanic": "scatter_pays",
   "reels": 5,
   "rows": 3,
   "jackpot_type": "fixed",

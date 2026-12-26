@@ -77,7 +77,7 @@ $data = json_decode(curl_exec($ch), true);
   "volatility": "high",
   "mechanic": "lines",
   "reels": 5,
-  "rows": 3,
+  "rows": 4,
   "jackpot_type": "none",
   "has_bonus_buy": "yes",
   "bonus_buys": [

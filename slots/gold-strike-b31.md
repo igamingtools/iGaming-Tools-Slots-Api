@@ -61,10 +61,10 @@ $data = json_decode(curl_exec($ch), true);
     "name": "Blueprint Gaming"
   },
   "game_category": "video_slot",
-  "rtp_default": "94.00",
+  "rtp_default": "96.00",
   "rtp_variants": [
     {
-      "rtp": "94.00",
+      "rtp": "96.00",
       "variant": "default",
       "is_default": true
     },
@@ -74,7 +74,7 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": false
     },
     {
-      "rtp": "96.00",
+      "rtp": "94.00",
       "variant": "operator_config",
       "is_default": false
     }

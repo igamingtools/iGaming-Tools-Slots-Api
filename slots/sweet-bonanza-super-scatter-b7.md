@@ -80,7 +80,7 @@ $data = json_decode(curl_exec($ch), true);
     }
   ],
   "volatility": "high",
-  "mechanic": "ways",
+  "mechanic": "scatter_pays",
   "reels": 6,
   "rows": 5,
   "jackpot_type": "none",
@@ -106,6 +106,10 @@ $data = json_decode(curl_exec($ch), true);
     {
       "slug": "fruits",
       "name": "Fruits"
+    },
+    {
+      "slug": "sweets",
+      "name": "Candy"
     }
   ],
   "features": [

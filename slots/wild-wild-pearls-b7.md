@@ -100,10 +100,6 @@ $data = json_decode(curl_exec($ch), true);
   "release_date": "2025-01-20",
   "themes": [
     {
-      "slug": "ancient-greece",
-      "name": "Ancient Greece"
-    },
-    {
       "slug": "ocean",
       "name": "Ocean"
     }

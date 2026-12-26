@@ -94,10 +94,6 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Casino"
     },
     {
-      "slug": "fruits",
-      "name": "Fruits"
-    },
-    {
       "slug": "money",
       "name": "Money"
     }

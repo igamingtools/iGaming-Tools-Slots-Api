@@ -81,10 +81,6 @@ $data = json_decode(curl_exec($ch), true);
     {
       "slug": "fire",
       "name": "Fire"
-    },
-    {
-      "slug": "fruits",
-      "name": "Fruits"
     }
   ],
   "features": [

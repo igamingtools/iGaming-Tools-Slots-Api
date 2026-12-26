@@ -81,10 +81,6 @@ $data = json_decode(curl_exec($ch), true);
     {
       "slug": "mafia",
       "name": "Mafia"
-    },
-    {
-      "slug": "western",
-      "name": "Western"
     }
   ],
   "features": [

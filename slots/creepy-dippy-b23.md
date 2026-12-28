@@ -75,7 +75,13 @@ $data = json_decode(curl_exec($ch), true);
   "rows": 5,
   "jackpot_type": "none",
   "has_bonus_buy": "yes",
-  "bonus_buys": [],
+  "bonus_buys": [
+    {
+      "label": "Free Spins",
+      "cost": "60.00",
+      "is_default": true
+    }
+  ],
   "release_date": "2022-01-01",
   "themes": [
     {

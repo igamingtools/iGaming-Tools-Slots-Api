@@ -61,10 +61,10 @@ $data = json_decode(curl_exec($ch), true);
     "name": "PoggiPlay"
   },
   "game_category": "video_slot",
-  "rtp_default": "95.00",
+  "rtp_default": "96.49",
   "rtp_variants": [
     {
-      "rtp": "95.00",
+      "rtp": "96.49",
       "variant": "default",
       "is_default": true
     }

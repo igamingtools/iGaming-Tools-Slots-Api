@@ -99,16 +99,16 @@ $data = json_decode(curl_exec($ch), true);
   ],
   "features": [
     {
+      "slug": "free_spins",
+      "name": "Free Spins"
+    },
+    {
       "slug": "hold-and-spin",
       "name": "Hold and Spin"
     },
     {
       "slug": "money-collect",
       "name": "Money Collect"
-    },
-    {
-      "slug": "multiplier-spots",
-      "name": "Multiplier Spots"
     }
   ],
   "assets": {

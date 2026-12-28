@@ -97,6 +97,7 @@
 | Fairytale Fortune | Pragmatic Play | [doc](fairytale-fortune-b7.md) | [live](https://i-gaming.tools/slot-games/fairytale-fortune-b7/) |
 | Hockey League | Pragmatic Play | [doc](hockey-league-b7.md) | [live](https://i-gaming.tools/slot-games/hockey-league-b7/) |
 | 5 Frozen Charms Megaways™ | Pragmatic Play | [doc](5-frozen-charms-megawaystm-b7.md) | [live](https://i-gaming.tools/slot-games/5-frozen-charms-megawaystm-b7/) |
+| Bird Up | PoggiPlay | [doc](bird-up-b23.md) | [live](https://i-gaming.tools/slot-games/bird-up-b23/) |
 | Big Bam\-book | Push Gaming | [doc](big-bam-book-b28.md) | [live](https://i-gaming.tools/slot-games/big-bam-book-b28/) |
 | Big Bamboo 2 | Push Gaming | [doc](big-bamboo-2-b28.md) | [live](https://i-gaming.tools/slot-games/big-bamboo-2-b28/) |
 | Chicken Road Gold | InOut Games | [doc](chicken-road-gold-b22.md) | [live](https://i-gaming.tools/slot-games/chicken-road-gold-b22/) |
@@ -114,6 +115,7 @@
 | Grand Hustle | InOut Games | [doc](grand-hustle-b22.md) | [live](https://i-gaming.tools/slot-games/grand-hustle-b22/) |
 | Kong Even More Money | Blueprint Gaming | [doc](kong-even-more-money-b31.md) | [live](https://i-gaming.tools/slot-games/kong-even-more-money-b31/) |
 | Almighty Mustang Express | Blueprint Gaming | [doc](almighty-mustang-express-b31.md) | [live](https://i-gaming.tools/slot-games/almighty-mustang-express-b31/) |
+| Christmas Control | PoggiPlay | [doc](christmas-control-b23.md) | [live](https://i-gaming.tools/slot-games/christmas-control-b23/) |
 | Game of Thrones | Blueprint Gaming | [doc](game-of-thrones-b31.md) | [live](https://i-gaming.tools/slot-games/game-of-thrones-b31/) |
 | Roulette | InOut Games | [doc](roulette-b22.md) | [live](https://i-gaming.tools/slot-games/roulette-b22/) |
 | Cryptos | InOut Games | [doc](cryptos-b22.md) | [live](https://i-gaming.tools/slot-games/cryptos-b22/) |
@@ -149,7 +151,6 @@
 | The Goonies | Blueprint Gaming | [doc](the-goonies-b31.md) | [live](https://i-gaming.tools/slot-games/the-goonies-b31/) |
 | Good Luck & Good Fortune | Pragmatic Play | [doc](good-luck-good-fortune-b7.md) | [live](https://i-gaming.tools/slot-games/good-luck-good-fortune-b7/) |
 | Caishen's Gold | Pragmatic Play | [doc](caishen-s-gold-b7.md) | [live](https://i-gaming.tools/slot-games/caishen-s-gold-b7/) |
-| Bird Up | PoggiPlay | [doc](bird-up-b23.md) | [live](https://i-gaming.tools/slot-games/bird-up-b23/) |
 | Aladdin and the Sorcerer | Pragmatic Play | [doc](aladdin-and-the-sorcerer-b7.md) | [live](https://i-gaming.tools/slot-games/aladdin-and-the-sorcerer-b7/) |
 | Gift X | BGaming | [doc](gift-x-b10.md) | [live](https://i-gaming.tools/slot-games/gift-x-b10/) |
 | Journey to the West | Pragmatic Play | [doc](journey-to-the-west-b7.md) | [live](https://i-gaming.tools/slot-games/journey-to-the-west-b7/) |
@@ -254,8 +255,6 @@
 | Cloud Piggies | Turbo Games | [doc](cloud-piggies-b27.md) | [live](https://i-gaming.tools/slot-games/cloud-piggies-b27/) |
 | Plinko AZTEC | InOut Games | [doc](plinko-aztec-b22.md) | [live](https://i-gaming.tools/slot-games/plinko-aztec-b22/) |
 | Vortex Powerplay | Turbo Games | [doc](vortex-powerplay-b27.md) | [live](https://i-gaming.tools/slot-games/vortex-powerplay-b27/) |
-| Bull Fight | PoggiPlay | [doc](bull-fight-b23.md) | [live](https://i-gaming.tools/slot-games/bull-fight-b23/) |
-| Fire Sloth | PoggiPlay | [doc](fire-sloth-b23.md) | [live](https://i-gaming.tools/slot-games/fire-sloth-b23/) |
 | Mines | Turbo Games | [doc](mines-b27.md) | [live](https://i-gaming.tools/slot-games/mines-b27/) |
 | Bubbles | Turbo Games | [doc](bubbles-b27.md) | [live](https://i-gaming.tools/slot-games/bubbles-b27/) |
 | Aero | Turbo Games | [doc](aero-b27.md) | [live](https://i-gaming.tools/slot-games/aero-b27/) |
@@ -263,12 +262,12 @@
 | Vortex Power Kick | Turbo Games | [doc](vortex-power-kick-b27.md) | [live](https://i-gaming.tools/slot-games/vortex-power-kick-b27/) |
 | Dice Twice | Turbo Games | [doc](dice-twice-b27.md) | [live](https://i-gaming.tools/slot-games/dice-twice-b27/) |
 | Lucky Captain | PoggiPlay | [doc](lucky-captain-b23.md) | [live](https://i-gaming.tools/slot-games/lucky-captain-b23/) |
-| Christmas Control | PoggiPlay | [doc](christmas-control-b23.md) | [live](https://i-gaming.tools/slot-games/christmas-control-b23/) |
+| Bull Fight | PoggiPlay | [doc](bull-fight-b23.md) | [live](https://i-gaming.tools/slot-games/bull-fight-b23/) |
+| Fire Sloth | PoggiPlay | [doc](fire-sloth-b23.md) | [live](https://i-gaming.tools/slot-games/fire-sloth-b23/) |
 | Eye of Horus Megaways | Blueprint Gaming | [doc](eye-of-horus-megaways-b31.md) | [live](https://i-gaming.tools/slot-games/eye-of-horus-megaways-b31/) |
 | Turbo Plinko | Turbo Games | [doc](turbo-plinko-b27.md) | [live](https://i-gaming.tools/slot-games/turbo-plinko-b27/) |
 | Fast Fielder | Turbo Games | [doc](fast-fielder-b27.md) | [live](https://i-gaming.tools/slot-games/fast-fielder-b27/) |
 | Rings Of Olympus | Turbo Games | [doc](rings-of-olympus-b27.md) | [live](https://i-gaming.tools/slot-games/rings-of-olympus-b27/) |
-| Burial Warfare | PoggiPlay | [doc](burial-warfare-b23.md) | [live](https://i-gaming.tools/slot-games/burial-warfare-b23/) |
 | Mysteco | Turbo Games | [doc](mysteco-b27.md) | [live](https://i-gaming.tools/slot-games/mysteco-b27/) |
 | Fruit Towers | Turbo Games | [doc](fruit-towers-b27.md) | [live](https://i-gaming.tools/slot-games/fruit-towers-b27/) |
 | Vortex Aero | Turbo Games | [doc](vortex-aero-b27.md) | [live](https://i-gaming.tools/slot-games/vortex-aero-b27/) |
@@ -280,6 +279,7 @@
 | Diamond Strike | Pragmatic Play | [doc](diamond-strike-b7.md) | [live](https://i-gaming.tools/slot-games/diamond-strike-b7/) |
 | Crash | InOut Games | [doc](crash-b22.md) | [live](https://i-gaming.tools/slot-games/crash-b22/) |
 | Nuwa Deluxe | Habanero | [doc](nuwa-deluxe-b29.md) | [live](https://i-gaming.tools/slot-games/nuwa-deluxe-b29/) |
+| Burial Warfare | PoggiPlay | [doc](burial-warfare-b23.md) | [live](https://i-gaming.tools/slot-games/burial-warfare-b23/) |
 | Chicken Zap\! | Turbo Games | [doc](chicken-zap-b27.md) | [live](https://i-gaming.tools/slot-games/chicken-zap-b27/) |
 | Dragon Kingdom – Eyes of Fire | Pragmatic Play | [doc](dragon-kingdom-eyes-of-fire-b7.md) | [live](https://i-gaming.tools/slot-games/dragon-kingdom-eyes-of-fire-b7/) |
 | Pamper Me | Habanero | [doc](pamper-me-b29.md) | [live](https://i-gaming.tools/slot-games/pamper-me-b29/) |
@@ -526,8 +526,8 @@
 | Gold Strike Express | Blueprint Gaming | [doc](gold-strike-express-b31.md) | [live](https://i-gaming.tools/slot-games/gold-strike-express-b31/) |
 | Pelican Payday | Pragmatic Play | [doc](pelican-payday-b7.md) | [live](https://i-gaming.tools/slot-games/pelican-payday-b7/) |
 | Joker's Jewels Cash | Pragmatic Play | [doc](joker-s-jewels-cash-b7.md) | [live](https://i-gaming.tools/slot-games/joker-s-jewels-cash-b7/) |
-| Bust a Nut | PoggiPlay | [doc](bust-a-nut-b23.md) | [live](https://i-gaming.tools/slot-games/bust-a-nut-b23/) |
 | Ultra Burn | Pragmatic Play | [doc](ultra-burn-b7.md) | [live](https://i-gaming.tools/slot-games/ultra-burn-b7/) |
+| Bust a Nut | PoggiPlay | [doc](bust-a-nut-b23.md) | [live](https://i-gaming.tools/slot-games/bust-a-nut-b23/) |
 | Panther Queen | Pragmatic Play | [doc](panther-queen-b7.md) | [live](https://i-gaming.tools/slot-games/panther-queen-b7/) |
 | Lucky Grace And Charm | Pragmatic Play | [doc](lucky-grace-and-charm-b7.md) | [live](https://i-gaming.tools/slot-games/lucky-grace-and-charm-b7/) |
 | The Money Men Megaways™ | Pragmatic Play | [doc](the-money-men-megawaystm-b7.md) | [live](https://i-gaming.tools/slot-games/the-money-men-megawaystm-b7/) |
@@ -547,24 +547,24 @@
 | Turbo Keno | Turbo Games | [doc](turbo-keno-b27.md) | [live](https://i-gaming.tools/slot-games/turbo-keno-b27/) |
 | Treasure of Anubis | BGaming | [doc](treasure-of-anubis-b10.md) | [live](https://i-gaming.tools/slot-games/treasure-of-anubis-b10/) |
 | Wild Celebrity Bus Megaways™ | Pragmatic Play | [doc](wild-celebrity-bus-megawaystm-b7.md) | [live](https://i-gaming.tools/slot-games/wild-celebrity-bus-megawaystm-b7/) |
-| Miss Cherry Wild Frames | BGaming | [doc](miss-cherry-wild-frames-b10.md) | [live](https://i-gaming.tools/slot-games/miss-cherry-wild-frames-b10/) |
 | Deadly Diamond | PoggiPlay | [doc](deadly-diamond-b23.md) | [live](https://i-gaming.tools/slot-games/deadly-diamond-b23/) |
+| Miss Cherry Wild Frames | BGaming | [doc](miss-cherry-wild-frames-b10.md) | [live](https://i-gaming.tools/slot-games/miss-cherry-wild-frames-b10/) |
 | Mines | PoggiPlay | [doc](mines-b23.md) | [live](https://i-gaming.tools/slot-games/mines-b23/) |
 | Rock Paper Scissors | InOut Games | [doc](rock-paper-scissors-b22.md) | [live](https://i-gaming.tools/slot-games/rock-paper-scissors-b22/) |
 | Chicken Road 2\.0 | InOut Games | [doc](chicken-road-2-0-b22.md) | [live](https://i-gaming.tools/slot-games/chicken-road-2-0-b22/) |
 | Jogo Do Bicho | InOut Games | [doc](jogo-do-bicho-b22.md) | [live](https://i-gaming.tools/slot-games/jogo-do-bicho-b22/) |
 | Lucky Mines | InOut Games | [doc](lucky-mines-b22.md) | [live](https://i-gaming.tools/slot-games/lucky-mines-b22/) |
 | Purple Fox | PoggiPlay | [doc](purple-fox-b23.md) | [live](https://i-gaming.tools/slot-games/purple-fox-b23/) |
-| Bunny & Clyde | PoggiPlay | [doc](bunny-clyde-b23.md) | [live](https://i-gaming.tools/slot-games/bunny-clyde-b23/) |
 | Penalty Cup | PoggiPlay | [doc](penalty-cup-b23.md) | [live](https://i-gaming.tools/slot-games/penalty-cup-b23/) |
-| Face Control | PoggiPlay | [doc](face-control-b23.md) | [live](https://i-gaming.tools/slot-games/face-control-b23/) |
 | Fortune of Olympus | Pragmatic Play | [doc](fortune-of-olympus-b7.md) | [live](https://i-gaming.tools/slot-games/fortune-of-olympus-b7/) |
+| Bunny & Clyde | PoggiPlay | [doc](bunny-clyde-b23.md) | [live](https://i-gaming.tools/slot-games/bunny-clyde-b23/) |
+| Face Control | PoggiPlay | [doc](face-control-b23.md) | [live](https://i-gaming.tools/slot-games/face-control-b23/) |
 | Turbo Mines | Turbo Games | [doc](turbo-mines-b27.md) | [live](https://i-gaming.tools/slot-games/turbo-mines-b27/) |
 | Towers | Turbo Games | [doc](towers-b27.md) | [live](https://i-gaming.tools/slot-games/towers-b27/) |
 | Book Of Mines | Turbo Games | [doc](book-of-mines-b27.md) | [live](https://i-gaming.tools/slot-games/book-of-mines-b27/) |
+| Football Mines | PoggiPlay | [doc](football-mines-b23.md) | [live](https://i-gaming.tools/slot-games/football-mines-b23/) |
 | Aztec Maiden | PoggiPlay | [doc](aztec-maiden-b23.md) | [live](https://i-gaming.tools/slot-games/aztec-maiden-b23/) |
 | Buffalo Duels | PoggiPlay | [doc](buffalo-duels-b23.md) | [live](https://i-gaming.tools/slot-games/buffalo-duels-b23/) |
-| Football Mines | PoggiPlay | [doc](football-mines-b23.md) | [live](https://i-gaming.tools/slot-games/football-mines-b23/) |
 | Fortune Trio: Minions Of Fu | BGaming | [doc](fortune-trio-minions-of-fu-b10.md) | [live](https://i-gaming.tools/slot-games/fortune-trio-minions-of-fu-b10/) |
 | Balloon Doggo | Turbo Games | [doc](balloon-doggo-b27.md) | [live](https://i-gaming.tools/slot-games/balloon-doggo-b27/) |
 | Shaolin Fortunes 100 | Habanero | [doc](shaolin-fortunes-100-b29.md) | [live](https://i-gaming.tools/slot-games/shaolin-fortunes-100-b29/) |
@@ -587,21 +587,21 @@
 | Vortex 2 Xmas | Turbo Games | [doc](vortex-2-xmas-b27.md) | [live](https://i-gaming.tools/slot-games/vortex-2-xmas-b27/) |
 | MegaBlock Empire | InOut Games | [doc](megablock-empire-b22.md) | [live](https://i-gaming.tools/slot-games/megablock-empire-b22/) |
 | Wild Wild Riches Returns | Pragmatic Play | [doc](wild-wild-riches-returns-b7.md) | [live](https://i-gaming.tools/slot-games/wild-wild-riches-returns-b7/) |
-| Elite Coin | PoggiPlay | [doc](elite-coin-b23.md) | [live](https://i-gaming.tools/slot-games/elite-coin-b23/) |
 | Sexy Joker | PoggiPlay | [doc](sexy-joker-b23.md) | [live](https://i-gaming.tools/slot-games/sexy-joker-b23/) |
+| Sexy Joker: Fortune Wheel | PoggiPlay | [doc](sexy-joker-fortune-wheel-b23.md) | [live](https://i-gaming.tools/slot-games/sexy-joker-fortune-wheel-b23/) |
+| Elite Coin | PoggiPlay | [doc](elite-coin-b23.md) | [live](https://i-gaming.tools/slot-games/elite-coin-b23/) |
 | Elite Coin 2 | PoggiPlay | [doc](elite-coin-2-b23.md) | [live](https://i-gaming.tools/slot-games/elite-coin-2-b23/) |
 | Fortune Rico | PoggiPlay | [doc](fortune-rico-b23.md) | [live](https://i-gaming.tools/slot-games/fortune-rico-b23/) |
-| Sexy Joker: Fortune Wheel | PoggiPlay | [doc](sexy-joker-fortune-wheel-b23.md) | [live](https://i-gaming.tools/slot-games/sexy-joker-fortune-wheel-b23/) |
 | Wild Wild Bananas | Pragmatic Play | [doc](wild-wild-bananas-b7.md) | [live](https://i-gaming.tools/slot-games/wild-wild-bananas-b7/) |
 | Black Bull | Pragmatic Play | [doc](black-bull-b7.md) | [live](https://i-gaming.tools/slot-games/black-bull-b7/) |
 | Aztec Magic MEGAWAYS™ | BGaming | [doc](aztec-magic-megawaystm-b10.md) | [live](https://i-gaming.tools/slot-games/aztec-magic-megawaystm-b10/) |
 | Pyramid King | Pragmatic Play | [doc](pyramid-king-b7.md) | [live](https://i-gaming.tools/slot-games/pyramid-king-b7/) |
-| Frozen Mines | PoggiPlay | [doc](frozen-mines-b23.md) | [live](https://i-gaming.tools/slot-games/frozen-mines-b23/) |
-| Fiesta Trio | PoggiPlay | [doc](fiesta-trio-b23.md) | [live](https://i-gaming.tools/slot-games/fiesta-trio-b23/) |
 | Big Bass Cluster Catch | Pragmatic Play | [doc](big-bass-cluster-catch-b7.md) | [live](https://i-gaming.tools/slot-games/big-bass-cluster-catch-b7/) |
 | Fruit Party 2 | Pragmatic Play | [doc](fruit-party-2-b7.md) | [live](https://i-gaming.tools/slot-games/fruit-party-2-b7/) |
 | Santa's Wonderland | Pragmatic Play | [doc](santa-s-wonderland-b7.md) | [live](https://i-gaming.tools/slot-games/santa-s-wonderland-b7/) |
 | Shining Hot 5 | Pragmatic Play | [doc](shining-hot-5-b7.md) | [live](https://i-gaming.tools/slot-games/shining-hot-5-b7/) |
+| Fiesta Trio | PoggiPlay | [doc](fiesta-trio-b23.md) | [live](https://i-gaming.tools/slot-games/fiesta-trio-b23/) |
+| Frozen Mines | PoggiPlay | [doc](frozen-mines-b23.md) | [live](https://i-gaming.tools/slot-games/frozen-mines-b23/) |
 | Fish Eye | Pragmatic Play | [doc](fish-eye-b7.md) | [live](https://i-gaming.tools/slot-games/fish-eye-b7/) |
 | Triple Pot Gold | Pragmatic Play | [doc](triple-pot-gold-b7.md) | [live](https://i-gaming.tools/slot-games/triple-pot-gold-b7/) |
 | Big Bass Halloween Splash 1000 | Pragmatic Play | [doc](big-bass-halloween-splash-1000-b7.md) | [live](https://i-gaming.tools/slot-games/big-bass-halloween-splash-1000-b7/) |
@@ -1012,7 +1012,6 @@
 | Crystal Caverns Megaways™ | Pragmatic Play | [doc](crystal-caverns-megawaystm-b7.md) | [live](https://i-gaming.tools/slot-games/crystal-caverns-megawaystm-b7/) |
 | Wild Heart | BGaming | [doc](wild-heart-b10.md) | [live](https://i-gaming.tools/slot-games/wild-heart-b10/) |
 | Jungle Gorilla | Pragmatic Play | [doc](jungle-gorilla-b7.md) | [live](https://i-gaming.tools/slot-games/jungle-gorilla-b7/) |
-| Book of Crown | PoggiPlay | [doc](book-of-crown-b23.md) | [live](https://i-gaming.tools/slot-games/book-of-crown-b23/) |
 | Reel Banks | Pragmatic Play | [doc](reel-banks-b7.md) | [live](https://i-gaming.tools/slot-games/reel-banks-b7/) |
 | Aviamasters | BGaming | [doc](aviamasters-b10.md) | [live](https://i-gaming.tools/slot-games/aviamasters-b10/) |
 | Aviamasters 2 | BGaming | [doc](aviamasters-2-b10.md) | [live](https://i-gaming.tools/slot-games/aviamasters-2-b10/) |
@@ -1020,6 +1019,7 @@
 | Backyard Grill | BGaming | [doc](backyard-grill-b10.md) | [live](https://i-gaming.tools/slot-games/backyard-grill-b10/) |
 | Gemza | BGaming | [doc](gemza-b10.md) | [live](https://i-gaming.tools/slot-games/gemza-b10/) |
 | Totally Hot | BGaming | [doc](totally-hot-b10.md) | [live](https://i-gaming.tools/slot-games/totally-hot-b10/) |
+| Book of Crown | PoggiPlay | [doc](book-of-crown-b23.md) | [live](https://i-gaming.tools/slot-games/book-of-crown-b23/) |
 | Panda Luck | BGaming | [doc](panda-luck-b10.md) | [live](https://i-gaming.tools/slot-games/panda-luck-b10/) |
 | Rocket Eruption: Triple Blast | BGaming | [doc](rocket-eruption-triple-blast-b10.md) | [live](https://i-gaming.tools/slot-games/rocket-eruption-triple-blast-b10/) |
 | Congo Cash XL | Pragmatic Play | [doc](congo-cash-xl-b7.md) | [live](https://i-gaming.tools/slot-games/congo-cash-xl-b7/) |
@@ -1102,10 +1102,10 @@
 | Lucky Turkey | BGaming | [doc](lucky-turkey-b10.md) | [live](https://i-gaming.tools/slot-games/lucky-turkey-b10/) |
 | Fruit Million St\. Patrick's | BGaming | [doc](fruit-million-st-patrick-s-b10.md) | [live](https://i-gaming.tools/slot-games/fruit-million-st-patrick-s-b10/) |
 | Lucky Clover Riches | Pocket Games Soft | [doc](lucky-clover-riches-b30.md) | [live](https://i-gaming.tools/slot-games/lucky-clover-riches-b30/) |
-| Aztec Totem | PoggiPlay | [doc](aztec-totem-b23.md) | [live](https://i-gaming.tools/slot-games/aztec-totem-b23/) |
 | Aloha King Elvis X\-mas | BGaming | [doc](aloha-king-elvis-x-mas-b10.md) | [live](https://i-gaming.tools/slot-games/aloha-king-elvis-x-mas-b10/) |
 | Divine Queen: Heart of Ice | BGaming | [doc](divine-queen-heart-of-ice-b10.md) | [live](https://i-gaming.tools/slot-games/divine-queen-heart-of-ice-b10/) |
 | Penalty Duel with Júlio César | BGaming | [doc](penalty-duel-with-j-lio-c-sar-b10.md) | [live](https://i-gaming.tools/slot-games/penalty-duel-with-j-lio-c-sar-b10/) |
+| Aztec Totem | PoggiPlay | [doc](aztec-totem-b23.md) | [live](https://i-gaming.tools/slot-games/aztec-totem-b23/) |
 | Cat's Soup | BGaming | [doc](cat-s-soup-b10.md) | [live](https://i-gaming.tools/slot-games/cat-s-soup-b10/) |
 | Doddy And Haddzy Bonanza | BGaming | [doc](doddy-and-haddzy-bonanza-b10.md) | [live](https://i-gaming.tools/slot-games/doddy-and-haddzy-bonanza-b10/) |
 | Alien Fruits 2 | BGaming | [doc](alien-fruits-2-b10.md) | [live](https://i-gaming.tools/slot-games/alien-fruits-2-b10/) |
@@ -1181,27 +1181,27 @@
 | Limbo Rider | Turbo Games | [doc](limbo-rider-b27.md) | [live](https://i-gaming.tools/slot-games/limbo-rider-b27/) |
 | Book of Hidden Tombs | BGaming | [doc](book-of-hidden-tombs-b10.md) | [live](https://i-gaming.tools/slot-games/book-of-hidden-tombs-b10/) |
 | Arrow | BGaming | [doc](arrow-b10.md) | [live](https://i-gaming.tools/slot-games/arrow-b10/) |
+| Chicken Curry | PoggiPlay | [doc](chicken-curry-b23.md) | [live](https://i-gaming.tools/slot-games/chicken-curry-b23/) |
 | Book of Cats MEGAWAYS | BGaming | [doc](book-of-cats-megaways-b10.md) | [live](https://i-gaming.tools/slot-games/book-of-cats-megaways-b10/) |
 | Chicken Run | PoggiPlay | [doc](chicken-run-b23.md) | [live](https://i-gaming.tools/slot-games/chicken-run-b23/) |
 | St\. Patrick's Pots Hold and Win | BGaming | [doc](st-patrick-s-pots-hold-and-win-b10.md) | [live](https://i-gaming.tools/slot-games/st-patrick-s-pots-hold-and-win-b10/) |
 | Miss Cherry Fruits X\-mas | BGaming | [doc](miss-cherry-fruits-x-mas-b10.md) | [live](https://i-gaming.tools/slot-games/miss-cherry-fruits-x-mas-b10/) |
-| Cyber 3x3 | PoggiPlay | [doc](cyber-3x3-b23.md) | [live](https://i-gaming.tools/slot-games/cyber-3x3-b23/) |
-| Chicken Curry | PoggiPlay | [doc](chicken-curry-b23.md) | [live](https://i-gaming.tools/slot-games/chicken-curry-b23/) |
 | Calle Piñata | PoggiPlay | [doc](calle-pi-ata-b23.md) | [live](https://i-gaming.tools/slot-games/calle-pi-ata-b23/) |
+| Cyber 3x3 | PoggiPlay | [doc](cyber-3x3-b23.md) | [live](https://i-gaming.tools/slot-games/cyber-3x3-b23/) |
 | Sea of Spirits | Push Gaming | [doc](sea-of-spirits-b28.md) | [live](https://i-gaming.tools/slot-games/sea-of-spirits-b28/) |
 | Big Burger Load it up with Xtra cheese | Pragmatic Play | [doc](big-burger-load-it-up-with-xtra-cheese-b7.md) | [live](https://i-gaming.tools/slot-games/big-burger-load-it-up-with-xtra-cheese-b7/) |
 | Roman Coin | PoggiPlay | [doc](roman-coin-b23.md) | [live](https://i-gaming.tools/slot-games/roman-coin-b23/) |
 | Scooter Biker | PoggiPlay | [doc](scooter-biker-b23.md) | [live](https://i-gaming.tools/slot-games/scooter-biker-b23/) |
 | Bubble Up\! | Pragmatic Play | [doc](bubble-up-b7.md) | [live](https://i-gaming.tools/slot-games/bubble-up-b7/) |
-| Blueberry Island | PoggiPlay | [doc](blueberry-island-b23.md) | [live](https://i-gaming.tools/slot-games/blueberry-island-b23/) |
 | Pumpkin Potion | PoggiPlay | [doc](pumpkin-potion-b23.md) | [live](https://i-gaming.tools/slot-games/pumpkin-potion-b23/) |
 | Blue Invaders | PoggiPlay | [doc](blue-invaders-b23.md) | [live](https://i-gaming.tools/slot-games/blue-invaders-b23/) |
+| Blueberry Island | PoggiPlay | [doc](blueberry-island-b23.md) | [live](https://i-gaming.tools/slot-games/blueberry-island-b23/) |
+| Christmas Coin | PoggiPlay | [doc](christmas-coin-b23.md) | [live](https://i-gaming.tools/slot-games/christmas-coin-b23/) |
 | Fat Rabbit | Push Gaming | [doc](fat-rabbit-b28.md) | [live](https://i-gaming.tools/slot-games/fat-rabbit-b28/) |
 | Better Barn House Bonanza | Pragmatic Play | [doc](better-barn-house-bonanza-b7.md) | [live](https://i-gaming.tools/slot-games/better-barn-house-bonanza-b7/) |
 | Inside The Hat | PoggiPlay | [doc](inside-the-hat-b23.md) | [live](https://i-gaming.tools/slot-games/inside-the-hat-b23/) |
 | Fire Hopper | Push Gaming | [doc](fire-hopper-b28.md) | [live](https://i-gaming.tools/slot-games/fire-hopper-b28/) |
 | Mystery Mission \- To The Moon | Push Gaming | [doc](mystery-mission-to-the-moon-b28.md) | [live](https://i-gaming.tools/slot-games/mystery-mission-to-the-moon-b28/) |
-| Christmas Coin | PoggiPlay | [doc](christmas-coin-b23.md) | [live](https://i-gaming.tools/slot-games/christmas-coin-b23/) |
 | Deadly 5 | Push Gaming | [doc](deadly-5-b28.md) | [live](https://i-gaming.tools/slot-games/deadly-5-b28/) |
 | Jammin' Jars | Push Gaming | [doc](jammin-jars-b28.md) | [live](https://i-gaming.tools/slot-games/jammin-jars-b28/) |
 | Big Bamboo | Push Gaming | [doc](big-bamboo-b28.md) | [live](https://i-gaming.tools/slot-games/big-bamboo-b28/) |

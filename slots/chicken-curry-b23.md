@@ -61,10 +61,10 @@ $data = json_decode(curl_exec($ch), true);
     "name": "PoggiPlay"
   },
   "game_category": "crash",
-  "rtp_default": "95.00",
+  "rtp_default": "96.00",
   "rtp_variants": [
     {
-      "rtp": "95.00",
+      "rtp": "96.00",
       "variant": "default",
       "is_default": true
     }
@@ -87,7 +87,16 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Food"
     }
   ],
-  "features": [],
+  "features": [
+    {
+      "slug": "cash-out",
+      "name": "Cash Out"
+    },
+    {
+      "slug": "level-progression",
+      "name": "Level Progression"
+    }
+  ],
   "assets": {
     "logo_url": "<live CDN url — request the endpoint>",
     "screenshots": [

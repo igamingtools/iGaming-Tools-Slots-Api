@@ -97,12 +97,12 @@ $data = json_decode(curl_exec($ch), true);
       "name": "Cash Out"
     },
     {
-      "slug": "multiplier",
-      "name": "Multiplier"
-    },
-    {
       "slug": "prize-ladder",
       "name": "Prize Ladder"
+    },
+    {
+      "slug": "progressive_multiplier",
+      "name": "Progressive Multiplier"
     }
   ],
   "assets": {

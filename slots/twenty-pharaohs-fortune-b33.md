@@ -82,7 +82,7 @@ $data = json_decode(curl_exec($ch), true);
       "is_default": true
     }
   ],
-  "release_date": null,
+  "release_date": "2026-05-01",
   "themes": [
     {
       "slug": "egyptian",

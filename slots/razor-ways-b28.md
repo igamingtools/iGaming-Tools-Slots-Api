@@ -87,13 +87,13 @@ $data = json_decode(curl_exec($ch), true);
   "has_bonus_buy": "yes",
   "bonus_buys": [
     {
-      "label": "Converter into Wild",
-      "cost": "67.00",
+      "label": "Free Spins x1 Multiplier",
+      "cost": "73.00",
       "is_default": true
     },
     {
-      "label": "Razor Reveal",
-      "cost": "50.00",
+      "label": "Converter into Wild",
+      "cost": "67.00",
       "is_default": false
     }
   ],

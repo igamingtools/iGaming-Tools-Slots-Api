@@ -85,7 +85,13 @@ $data = json_decode(curl_exec($ch), true);
   "rows": 4,
   "jackpot_type": "fixed",
   "has_bonus_buy": "yes",
-  "bonus_buys": [],
+  "bonus_buys": [
+    {
+      "label": "Bonus Claw Game",
+      "cost": "80.00",
+      "is_default": true
+    }
+  ],
   "release_date": "2024-09-26",
   "themes": [
     {

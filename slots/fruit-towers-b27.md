@@ -70,7 +70,7 @@ $data = json_decode(curl_exec($ch), true);
     },
     {
       "rtp": "94.22",
-      "variant": "player_config",
+      "variant": "default",
       "is_default": false
     }
   ],

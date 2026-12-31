@@ -87,13 +87,13 @@ $data = json_decode(curl_exec($ch), true);
   "has_bonus_buy": "yes",
   "bonus_buys": [
     {
-      "label": "2 Wild Stacks",
-      "cost": "18.80",
+      "label": "x1 Multiplier",
+      "cost": "51.00",
       "is_default": true
     },
     {
-      "label": "3 Wild Stacks",
-      "cost": "83.00",
+      "label": "2 Wild Stacks",
+      "cost": "18.80",
       "is_default": false
     }
   ],

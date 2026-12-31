@@ -70,7 +70,7 @@ $data = json_decode(curl_exec($ch), true);
     },
     {
       "rtp": "89.41",
-      "variant": "feature",
+      "variant": "default",
       "is_default": false
     }
   ],

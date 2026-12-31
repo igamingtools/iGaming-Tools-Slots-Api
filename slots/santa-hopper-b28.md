@@ -87,13 +87,13 @@ $data = json_decode(curl_exec($ch), true);
   "has_bonus_buy": "yes",
   "bonus_buys": [
     {
-      "label": "Jingle Drop Feature",
-      "cost": "20.00",
+      "label": "Random Bonus Symbol",
+      "cost": "100.00",
       "is_default": true
     },
     {
-      "label": "Jingle Drop Feature with Instant Prizes Guaranteed",
-      "cost": "75.00",
+      "label": "Jingle Drop Feature",
+      "cost": "20.00",
       "is_default": false
     }
   ],

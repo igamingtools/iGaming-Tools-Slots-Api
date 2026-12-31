@@ -85,7 +85,18 @@ $data = json_decode(curl_exec($ch), true);
   "rows": null,
   "jackpot_type": "unknown",
   "has_bonus_buy": "yes",
-  "bonus_buys": [],
+  "bonus_buys": [
+    {
+      "label": "Free Spins",
+      "cost": "100.00",
+      "is_default": true
+    },
+    {
+      "label": "Free Spins with a guaranteed high expanding symbol",
+      "cost": "150.00",
+      "is_default": false
+    }
+  ],
   "release_date": "2022-11-03",
   "themes": [
     {

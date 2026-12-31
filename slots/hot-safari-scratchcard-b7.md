@@ -67,6 +67,11 @@ $data = json_decode(curl_exec($ch), true);
       "rtp": "80.82",
       "variant": "default",
       "is_default": true
+    },
+    {
+      "rtp": "89.80",
+      "variant": "default",
+      "is_default": false
     }
   ],
   "volatility": "",

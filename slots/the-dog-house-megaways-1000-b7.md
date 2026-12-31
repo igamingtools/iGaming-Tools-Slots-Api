@@ -87,13 +87,13 @@ $data = json_decode(curl_exec($ch), true);
   "has_bonus_buy": "yes",
   "bonus_buys": [
     {
-      "label": "Super Free Spins 2",
-      "cost": "2500.00",
+      "label": "Free Spins",
+      "cost": "100.00",
       "is_default": true
     },
     {
-      "label": "Free Spins",
-      "cost": "100.00",
+      "label": "Super Free Spins 1",
+      "cost": "500.00",
       "is_default": false
     }
   ],

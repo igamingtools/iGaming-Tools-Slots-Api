@@ -85,7 +85,18 @@ $data = json_decode(curl_exec($ch), true);
   "rows": 3,
   "jackpot_type": "fixed",
   "has_bonus_buy": "yes",
-  "bonus_buys": [],
+  "bonus_buys": [
+    {
+      "label": "Free Spins",
+      "cost": "50.00",
+      "is_default": true
+    },
+    {
+      "label": "Gold Respin",
+      "cost": "40.00",
+      "is_default": false
+    }
+  ],
   "release_date": "2023-05-11",
   "themes": [
     {

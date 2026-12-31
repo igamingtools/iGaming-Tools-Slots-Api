@@ -85,7 +85,18 @@ $data = json_decode(curl_exec($ch), true);
   "rows": 4,
   "jackpot_type": "unknown",
   "has_bonus_buy": "yes",
-  "bonus_buys": [],
+  "bonus_buys": [
+    {
+      "label": "10 Free Spins",
+      "cost": "50.00",
+      "is_default": true
+    },
+    {
+      "label": "10 Free Spins with 2x2 Wilds",
+      "cost": "120.00",
+      "is_default": false
+    }
+  ],
   "release_date": "2026-08-13",
   "themes": [
     {

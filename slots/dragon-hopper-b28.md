@@ -87,13 +87,13 @@ $data = json_decode(curl_exec($ch), true);
   "has_bonus_buy": "yes",
   "bonus_buys": [
     {
-      "label": "Mystic Flare Feature",
-      "cost": "20.00",
+      "label": "Random Bonus Symbol",
+      "cost": "100.00",
       "is_default": true
     },
     {
-      "label": "Mystic Flare Feature with Instant Prize",
-      "cost": "75.00",
+      "label": "Mystic Flare Feature",
+      "cost": "20.00",
       "is_default": false
     }
   ],

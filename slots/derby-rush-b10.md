@@ -85,7 +85,18 @@ $data = json_decode(curl_exec($ch), true);
   "rows": 5,
   "jackpot_type": "none",
   "has_bonus_buy": "yes",
-  "bonus_buys": [],
+  "bonus_buys": [
+    {
+      "label": "Super Bonus: Free Spins with multipliers up to x10",
+      "cost": "75.00",
+      "is_default": true
+    },
+    {
+      "label": "Mega Bonus: Free Spins with multipliers up to x25",
+      "cost": "150.00",
+      "is_default": false
+    }
+  ],
   "release_date": "2026-04-15",
   "themes": [
     {

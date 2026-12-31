@@ -70,7 +70,7 @@ $data = json_decode(curl_exec($ch), true);
     },
     {
       "rtp": "96.06",
-      "variant": "default",
+      "variant": "ante_bet",
       "is_default": false
     }
   ],

@@ -87,13 +87,13 @@ $data = json_decode(curl_exec($ch), true);
   "has_bonus_buy": "yes",
   "bonus_buys": [
     {
-      "label": "Full-Screen Golden Pharaoh Symbols",
-      "cost": "250.00",
+      "label": "Free Spins, 3 Bonus Symbols -> 8 spins",
+      "cost": "92.70",
       "is_default": true
     },
     {
-      "label": "Free Spins, 3 Bonus Symbols -> 8 spins",
-      "cost": "92.70",
+      "label": "Full-Screen Golden Pharaoh Symbols",
+      "cost": "250.00",
       "is_default": false
     }
   ],

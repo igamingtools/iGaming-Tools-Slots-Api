@@ -70,7 +70,7 @@ $data = json_decode(curl_exec($ch), true);
     },
     {
       "rtp": "96.36",
-      "variant": "operator_config",
+      "variant": "default",
       "is_default": false
     }
   ],

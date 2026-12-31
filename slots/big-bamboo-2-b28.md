@@ -87,13 +87,13 @@ $data = json_decode(curl_exec($ch), true);
   "has_bonus_buy": "yes",
   "bonus_buys": [
     {
-      "label": "Mystery Bamboo Symbols",
-      "cost": "5.00",
+      "label": "Random Bonus Symbols",
+      "cost": "150.00",
       "is_default": true
     },
     {
-      "label": "Golden Bamboo Feature",
-      "cost": "250.00",
+      "label": "Mystery Bamboo Symbols",
+      "cost": "5.00",
       "is_default": false
     }
   ],

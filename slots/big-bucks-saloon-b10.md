@@ -61,10 +61,10 @@ $data = json_decode(curl_exec($ch), true);
     "name": "BGaming"
   },
   "game_category": "video_slot",
-  "rtp_default": "96.00",
+  "rtp_default": "97.01",
   "rtp_variants": [
     {
-      "rtp": "96.00",
+      "rtp": "97.01",
       "variant": "default",
       "is_default": true
     }
